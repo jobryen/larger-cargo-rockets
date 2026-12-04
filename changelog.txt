@@ -1,0 +1,45 @@
+Version: 1.2.6
+Date: 2026-07-07
+  Fixes:
+    - Rocket part productivity now also works on cargo rockets.
+---------------------------------------------------------------------------------------------------
+Version: 1.2.5
+Date: 2026-07-03
+  Changes:
+    - Cleaned up unused helper functions and startup-setting references.
+    - Fixed the classic cargo rocket sprite startup setting so it is read correctly.
+
+---------------------------------------------------------------------------------------------------
+Version: 1.2.4
+Date: 2026-07-03
+  Fixes:
+    - Fixed the cargo rocket visual prototype using the full Classic Rocket Silo rocket sprite, smoke, flame, shadow, glare and launch-offset block.
+    - Fixed mixed old/new rocket visuals by replacing the left/right flame animations and classic launch offsets on the private cargo rocket entity.
+    - Kept the vanilla rocket silo unchanged; only Larger Cargo Rockets' private cargo rocket entity uses the classic graphics.
+
+---------------------------------------------------------------------------------------------------
+Version: 1.2.3
+Date: 2026-07-03
+  Changes:
+    - Replaced the generated placeholder cargo rocket sprite with the Factorio 1.x rocket graphics.
+
+---------------------------------------------------------------------------------------------------
+Version: 1.2.0
+Date: 03. 07. 2026
+  Changes:
+    - Added a private cargo rocket entity for the Cargo Rocket Silo.
+    - Added an option for cargo rockets to use a classic 1.1-style rocket sprite.
+    - Added a private hidden cargo rocket-part recipe used only by the Cargo Rocket Silo.
+    - Cargo rockets research now always requires space science packs.
+---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 03. 07. 2026
+  Changes:
+    - Added a separate Cargo Rocket Silo item, recipe, entity and technology.
+    - Left the vanilla rocket silo unchanged.
+    - Cargo rocket capacity and launch cost are configurable.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 03. 07. 2026
+  Changes:
+    - Initial version.
